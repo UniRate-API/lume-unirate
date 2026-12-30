@@ -1,0 +1,25 @@
+{
+  "name": "@unirate/lume",
+  "version": "0.1.0",
+  "description": "Exchange rates at build time for Lume sites: a currency-conversion filter and global rates data from the UniRate API",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://unirateapi.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/UniRate-API/lume-unirate.git"
+  },
+  "bugs": "https://github.com/UniRate-API/lume-unirate/issues",
+  "keywords": ["lume", "lume-plugin", "currency", "exchange-rates", "unirate"],
+  "exports": {
+    "types": "./mod.d.ts",
+    "import": "./mod.js"
+  },
+  "files": ["mod.js", "mod.d.ts"],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test mod_test.js"
+  }
+}
